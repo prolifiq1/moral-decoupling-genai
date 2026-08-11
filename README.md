@@ -1,5 +1,7 @@
 # Separating the Art from the Algorithm
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21891837.svg)](https://doi.org/10.5281/zenodo.21891837)
+
 Code and labels for *Separating the Art from the Algorithm: Detecting Moral
 Decoupling in Consumer Discourse About Generative AI* (UK AI 2026, PMLR).
 
