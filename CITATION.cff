@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or these labels, please cite the paper."
+title: "Separating the Art from the Algorithm: Detecting Moral Decoupling in Consumer Discourse About Generative AI"
+authors:
+  - family-names: Onuchukwu
+    given-names: Joseph Chimezie
+    affiliation: "Centre of Excellence for Data Science, Artificial Intelligence and Modelling (DAIM), University of Hull"
+  - family-names: Mboli
+    given-names: Julius
+    affiliation: "Centre of Excellence for Data Science, Artificial Intelligence and Modelling (DAIM), University of Hull"
+year: 2026
+conference:
+  name: "Fourth UK AI Conference"
+license: MIT
